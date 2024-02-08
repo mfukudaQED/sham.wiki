@@ -5,3 +5,5 @@
 # [[For Users]]
 
 # [[For Admin]]
+
+# [[Benchmark of OpenMX]]
