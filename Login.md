@@ -13,4 +13,18 @@ ssh-keygen -t rsa -b 4096 {-f <key_name>}
 秘密鍵：id_rsa  
 公開鍵：id_rsa.pub
 
-## 
+## 公開鍵登録の方法
+管理者に公開鍵id_rsa.pubを送る。（中身のテキストを送ってもよい。）
+
+## ssh接続
+アカウント名「t0001」でshamに接続する場合、
+```
+ssh -YC t0001@sham.issp.u-tokyo.ac.jp
+```
+
+## ~/.ssh/configの設定
+毎回上記のssh接続を書くのは大変なので、
+configファイルに接続方法などを記載しておくと便利。
+
+
+
