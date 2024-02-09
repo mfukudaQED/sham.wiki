@@ -25,9 +25,9 @@ ssh -YC t0001@sham.issp.u-tokyo.ac.jp
 
 ## ~/.ssh/configの設定
 毎回上記のssh接続を書くのは大変なので、
-configファイルに接続方法などを記載しておくと便利。
+configファイルに接続方法などを記載しておくと便利。  
 以下は
-```
+``` ~/.ssh/config
 ### Setting for all Hosts ###
 Host *
   # Keep connecting ssh
