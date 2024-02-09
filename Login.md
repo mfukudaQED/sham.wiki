@@ -6,6 +6,7 @@ shamへの接続は公開鍵によるssh接続を用います。
 ```
 ssh-keygen -t rsa -b 4096 {-f <key_name>}
 ```
+パスワードは必ず設定すること。
 
 -f は鍵の名称を変えたい場合にパスから指定する。  
 `-f /home/[user_name]/.ssh/[key_name]`  
@@ -14,7 +15,7 @@ ssh-keygen -t rsa -b 4096 {-f <key_name>}
 公開鍵：id_rsa.pub
 
 ## 公開鍵登録の方法
-管理者に公開鍵id_rsa.pubを送る。（中身のテキストを送ってもよい。）
+管理者に公開鍵id_rsa.pubを送る。
 
 ## ssh接続
 例えば、アカウント名「t0001」でshamに接続する場合、
