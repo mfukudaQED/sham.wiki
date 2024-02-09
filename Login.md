@@ -17,7 +17,7 @@ ssh-keygen -t rsa -b 4096 {-f <key_name>}
 管理者に公開鍵id_rsa.pubを送る。（中身のテキストを送ってもよい。）
 
 ## ssh接続
-アカウント名「t0001」でshamに接続する場合、
+例えば、アカウント名「t0001」でshamに接続する場合、
 ```
 ssh -YC t0001@sham.issp.u-tokyo.ac.jp
 ```
