@@ -44,7 +44,7 @@ Host sham
   ForwardX11 yes
   ForwardAgent yes
 ```
-ユーザ名や秘密鍵のpathを適宜変更する。
+ユーザ名や秘密鍵のpathを適宜変更する。  
 sshの際に上記のconfigファイルが自動で読み込まれる。  
 shamへの接続は、
 ```
