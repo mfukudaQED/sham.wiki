@@ -26,6 +26,21 @@ ssh -YC t0001@sham.issp.u-tokyo.ac.jp
 ## ~/.ssh/configの設定
 毎回上記のssh接続を書くのは大変なので、
 configファイルに接続方法などを記載しておくと便利。
+以下は
+```
+### Setting for all Hosts ###
+Host *
+  # Keep connecting ssh
+  ServerAliveInterval 15
+  ServerAliveCountMax 10
 
+### Setting for individual Hosts ###
+Host sham
+  HostName sham.issp.u-tokyo.ac.jp
+  User t0001
+  IdentityFile ~/.ssh/sham/id_rsa
+  ForwardX11 yes
+  ForwardAgent yes
+```
 
 
