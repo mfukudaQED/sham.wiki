@@ -2,7 +2,7 @@
 shamへの接続は公開鍵によるssh接続を用います。
 
 ## 公開鍵の作成方法
-以下のコマンドでキーを作成します。[Ref](https://qiita.com/kazokmr/items/754169cfa996b24fcbf5)
+自分のPC上で、以下のコマンドでキーを作成します。[Ref](https://qiita.com/kazokmr/items/754169cfa996b24fcbf5)
 ```
 ssh-keygen -t rsa -b 4096 {-f <key_name>}
 ```
