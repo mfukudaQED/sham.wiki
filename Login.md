@@ -26,8 +26,8 @@ ssh -YC t0001@sham.issp.u-tokyo.ac.jp
 ## ~/.ssh/configの設定
 毎回上記のssh接続を書くのは大変なので、
 configファイルに接続方法などを記載しておくと便利。  
-以下は
-``` ~/.ssh/config
+以下の内容を ~/.ssh/configに記述しておく。
+```
 ### Setting for all Hosts ###
 Host *
   # Keep connecting ssh
@@ -42,5 +42,12 @@ Host sham
   ForwardX11 yes
   ForwardAgent yes
 ```
+sshの際に上記のconfigファイルが自動で読み込まれる。
+shamへの接続は、
+```
+ssh sham
+```
+とすればよい。
+
 
 
