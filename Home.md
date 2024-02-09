@@ -1,9 +1,9 @@
-# About
+## About
 
-# [[System info]]
+## [[System info]]
 
-# [[For Users]]
+## [[For Users]]
 
-# [[For Admin]]
+## [[For Admin]]
 
-# [[Benchmark of OpenMX]]
+## [[Benchmark of OpenMX]]
