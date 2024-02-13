@@ -1,3 +1,8 @@
+
+## Sample scripts
+
+- For OpenMX
+```
 #!/bin/bash
 #SBATCH -J test
 #SBATCH -p sham_all
@@ -51,3 +56,4 @@ LOG="RESULT.std"
 $RUN $EXE -runtest -nt ${NUM_THREADS} > runtest.log
 
 #$RUN $EXE $INPUT -nt ${NUM_THREADS} > $LOG
+```
