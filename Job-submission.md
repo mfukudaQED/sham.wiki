@@ -15,6 +15,7 @@ NUM_PROCS_PER_NODES=32
 NUM_THREADS=4
 MEMORY_PER_CPU_CORE=1840
 
+TOTAL_NUM_CORES = 128 ### 128 cores in 1 node of sham
 NUM_PROCS=$((${NUM_PROCS_PER_NODES}*${NUM_NODES}))
 TOTAL_CORES_PER_TASK=$((${NUM_PROCS}*${NUM_THREADS}))
 NUM_PARALLEL_JOBS=$((${TOTAL_NUM_CORES}/${TOTAL_CORES_PER_TASK}))
@@ -32,12 +33,15 @@ export I_MPI_COLL_EXTERNAL=no
 export I_MPI_FABRICS=shm:ofi
 export I_MPI_PMI_LIBRARY=/opt/slurm-23.11.1/lib/libpmi.so
 RUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${NUM_THREADS} -N ${NUM_NODES}"
+#RUN="mpiexec -n ${NUM_PROCS}"
 ## ##
 
 ## For OpenMPI ##
 #module load compiler/2023.1.0 mkl/2023.1.0 openmpi/openmpi-4.1.5_intel-2021.9.0
 #export UCX_TLS='self,sm,ud'
-#RUN="mpirun -np ${NUM_PROCS}"
+#RUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${NUM_THREADS} -N ${NUM_NODES}"
+##RUN="mpirun -np ${NUM_PROCS}"
+##RUN="mpiexec.hydra -n ${NUM_PROCS}"
 ## ##
 
 
