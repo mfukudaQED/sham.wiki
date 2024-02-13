@@ -3,7 +3,7 @@
 - For OpenMX (1node, 32MPI, 4threads)
 ```
 #!/bin/bash
-#SBATCH -J test
+#SBATCH -J sample_job
 #SBATCH -p sham
 #SBATCH -N 1
 #SBATCH -t 0:30:0
