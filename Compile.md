@@ -17,5 +17,5 @@ Currently Loaded Modulefiles:
 - 利用可能なmoduleの確認  
 `$ module avail`  
 
-- moduleの読み込み
-`$ module load [module_name]`
+- moduleの読み込み  
+`$ module load [module_name]`  
