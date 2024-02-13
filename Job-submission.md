@@ -1,10 +1,10 @@
 ## Sample scripts
 
-- For OpenMX
+- For OpenMX (1node, 32MPI, 4threads)
 ```
 #!/bin/bash
 #SBATCH -J test
-#SBATCH -p sham_all
+#SBATCH -p sham
 #SBATCH -N 1
 #SBATCH -t 0:30:0
 #SBATCH --exclusive
