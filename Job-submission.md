@@ -19,7 +19,7 @@
 5. Show accounting info of finished job  
 `$ sacct -j [jobid]`
 
-## Sample of job scripts
+## Sample job scripts
 
 - For OpenMX (1node, 32MPI, 4threads)
 ```
