@@ -14,8 +14,6 @@ ssh-keygen -t rsa -b 4096 {-f <key_name>}
 秘密鍵：id_rsa  
 公開鍵：id_rsa.pub
 
-## 秘密鍵の
-
 ## 公開鍵登録の方法
 管理者に公開鍵id_rsa.pubを送る。
 
