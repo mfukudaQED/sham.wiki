@@ -1,4 +1,3 @@
-
 ## Sample scripts
 
 - For OpenMX
@@ -22,8 +21,6 @@ NUM_PARALLEL_JOBS=$((${TOTAL_NUM_CORES}/${TOTAL_CORES_PER_TASK}))
 export OMP_NUM_THREADS=${NUM_THREADS}
 ulimit -s unlimited
 ### ###
-
-
 
 
 ### Clear module setting ###
