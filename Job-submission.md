@@ -25,10 +25,11 @@ ulimit -s unlimited
 
 
 ### Clear module setting ###
-module purge
+module purge 1> /dev/null
 
 ## For IntelMPI ##
-module load compiler/2023.1.0 mpi mkl/2023.1.0
+module load compiler/2023.1.0 mpi mkl/2023.1.0 1> /dev/null
+module list
 export I_MPI_COLL_EXTERNAL=no
 export I_MPI_FABRICS=shm:ofi
 export I_MPI_PMI_LIBRARY=/opt/slurm-23.11.1/lib/libpmi.so
@@ -37,7 +38,8 @@ RUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${
 ## ##
 
 ## For OpenMPI ##
-#module load compiler/2023.1.0 mkl/2023.1.0 openmpi/openmpi-4.1.5_intel-2021.9.0
+#module load compiler/2023.1.0 mkl/2023.1.0 openmpi/openmpi-4.1.5_intel-2021.9.0 1> /dev/null
+#module list
 #export UCX_TLS='self,sm,ud'
 #RUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${NUM_THREADS} -N ${NUM_NODES}"
 ##RUN="mpirun -np ${NUM_PROCS}"
