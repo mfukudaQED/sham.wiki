@@ -10,7 +10,7 @@
   - SSD: 2TB $\times$ 7
 
 - job scheduler
-  - Slurm (manual [EN](https://slurm.schedmd.com/documentation.html)
+  - Slurm (manual [EN](https://slurm.schedmd.com/documentation.html) )
 
 # Software info
 - compiler
