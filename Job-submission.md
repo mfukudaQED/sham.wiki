@@ -1,13 +1,11 @@
-## Batch job
-
-```
 #!/bin/bash
 #SBATCH -J test
-#SBATCH -p sham
-#SBATCH -N 2
+#SBATCH -p sham_all
+#SBATCH -N 1
 #SBATCH -t 0:30:0
 #SBATCH --exclusive
 
+### Setting for parallel calculation ###
 NUM_NODES=${SLURM_JOB_NUM_NODES}
 NUM_PROCS_PER_NODES=32
 NUM_THREADS=4
@@ -17,22 +15,39 @@ NUM_PROCS=$((${NUM_PROCS_PER_NODES}*${NUM_NODES}))
 TOTAL_CORES_PER_TASK=$((${NUM_PROCS}*${NUM_THREADS}))
 NUM_PARALLEL_JOBS=$((${TOTAL_NUM_CORES}/${TOTAL_CORES_PER_TASK}))
 export OMP_NUM_THREADS=${NUM_THREADS}
-
-EXE="./a.out"
-SRUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${NUM_THREADS} -N ${NUM_NODES}"
-
-cd ${SLURM_SUBMIT_DIR}
 ulimit -s unlimited
+### ###
 
-### Module Setting ###
+
+
+
+### Clear module setting ###
 module purge
-module load compiler/2023.1.0 mpi mkl/2023.1.0
 
-### For Intel MPI ###
+## For IntelMPI ##
+module load compiler/2023.1.0 mpi mkl/2023.1.0
 export I_MPI_COLL_EXTERNAL=no
 export I_MPI_FABRICS=shm:ofi
 export I_MPI_PMI_LIBRARY=/opt/slurm-23.11.1/lib/libpmi.so
+RUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${NUM_THREADS} -N ${NUM_NODES}"
+## ##
 
-$SRUN $EXE
+## For OpenMPI ##
+#module load compiler/2023.1.0 mkl/2023.1.0 openmpi/openmpi-4.1.5_intel-2021.9.0
+#export UCX_TLS='self,sm,ud'
+#RUN="mpirun -np ${NUM_PROCS}"
+## ##
 
-```
+
+### Path of OpenMX binary ###
+PATH_OPENMX="/home/fukuda/program/openmx/openmx3.9/source"
+EXE="${PATH_OPENMX}/openmx"
+INPUT="INPUT.dat"
+LOG="RESULT.std"
+### ###
+
+
+### Job execution ###
+$RUN $EXE -runtest -nt ${NUM_THREADS} > runtest.log
+
+#$RUN $EXE $INPUT -nt ${NUM_THREADS} > $LOG
