@@ -13,12 +13,12 @@
   - Slurm (manual [EN](https://slurm.schedmd.com/documentation.html) )
 
 # Software info
-- compiler
-  - intel oneAPI
-  - aocc
+- Compiler
+  - Intel oneAPI
+  - AOCC
   - gcc
 - MPI
-  - intelMPI
+  - IntelMPI
   - OpenMPI
   
 
