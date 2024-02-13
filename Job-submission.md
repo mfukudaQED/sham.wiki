@@ -32,7 +32,7 @@ module load compiler/2023.1.0 mpi mkl/2023.1.0 1> /dev/null
 module list
 export I_MPI_COLL_EXTERNAL=no
 export I_MPI_FABRICS=shm:ofi
-export I_MPI_PMI_LIBRARY=/opt/slurm-23.11.1/lib/libpmi.so
+export I_MPI_PMI_LIBRARY=/opt/slurm-23.11.1/lib/libpmi.so # only for srun
 RUN="srun --exclusive --mem-per-cpu=${MEMORY_PER_CPU_CORE} -n ${NUM_PROCS} -c ${NUM_THREADS} -N ${NUM_NODES}"
 #RUN="mpiexec -n ${NUM_PROCS}"
 ## ##
