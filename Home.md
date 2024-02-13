@@ -7,3 +7,5 @@
 ## [[For Admin]]
 
 ## [[Benchmark of OpenMX]]
+
+## [[Tips]]
