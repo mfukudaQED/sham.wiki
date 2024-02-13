@@ -3,7 +3,7 @@
 1. Write a job script
 
 2. Submit job  
-`$ sbatch job_script`
+`$ sbatch [job_script]`
 
 3. See job status
   -  show list of jobs  
