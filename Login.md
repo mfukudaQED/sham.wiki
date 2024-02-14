@@ -23,6 +23,8 @@ ssh-keygen -t rsa -b 4096 {-f <key_name>}
 ```
 ssh -YC t0001@sham.issp.u-tokyo.ac.jp
 ```
+※現在、ISSPへVPN接続していない限り接続できません。
+（Currently, you cannot connect unless you have a VPN connection to ISSP.）
 
 ## ~/.ssh/configの設定
 毎回上記のssh接続を書くのは大変なので、
