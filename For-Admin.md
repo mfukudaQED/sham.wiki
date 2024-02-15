@@ -1,0 +1,2 @@
+- [[official manual]]
+- [[電源投入と停止]]
