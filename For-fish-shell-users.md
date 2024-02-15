@@ -10,7 +10,7 @@ $ fish
 curl -sL https://git.io/fisher | source && fisher install jorgebucaran/fisher
 ```
 
-- Packages of fish
+- Package installations of fish
   - z: `$ fisher install jethrokuan/z`
   - bd: `$ fisher install 0rax/fish-bd`
   - bass: `$ fisher install edc/bass`
