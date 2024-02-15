@@ -1,0 +1,1 @@
+  - 管理ノードのOSをupdateすると、計算ノードのOSおよびinfinibandのOSのupdateを行わなければならず、updateするたびに全ての動作テストを行う必要がある。
