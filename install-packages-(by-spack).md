@@ -5,6 +5,10 @@
 ```
 git clone https://github.com/spack/spack.git
 ```
+For setup of spack, write the following in ~./bashrc,
+```
+source ${HOME}/spack/share/spack/setup-env.sh
+```
 
 - install packages
   - fish: `$ spack install fish`
