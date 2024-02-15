@@ -5,7 +5,7 @@
 $ fish
 ```
 
-- Install fisher
+- Install fisher (type the following in the fish shell)
 ```
 curl -sL https://git.io/fisher | source && fisher install jorgebucaran/fisher
 ```
