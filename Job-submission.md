@@ -19,4 +19,6 @@
 5. Show accounting info of finished job  
 `$ sacct -j [jobid]`
 
+6. partition information
+`sinfo`
 
