@@ -12,7 +12,7 @@ curl -sL https://git.io/fisher | source && fisher install jorgebucaran/fisher
 
 - Packages of fish
   - z: `$ fisher install jethrokuan/z`
-  - bd: fisher install 0rax/fish-bd
-  - bass: fisher install edc/bass
-  - peco: fisher install oh-my-fish/plugin-peco
-  - fzf: jethrokuan/fzf
+  - bd: `$ fisher install 0rax/fish-bd`
+  - bass: `$ fisher install edc/bass`
+  - peco: `$ fisher install oh-my-fish/plugin-peco`
+  - fzf: `$ jethrokuan/fzf`
