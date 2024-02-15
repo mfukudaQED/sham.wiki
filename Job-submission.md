@@ -12,6 +12,8 @@
       ex) export SQUEUE_FORMAT="%.18i %.9P %.8j %.8u %.2t %.10M %.20S %.6D %Z"
   - show detail of the job  
 `$ scontrol show job [jobid]`  
+  - show partition information  
+`sinfo`  
 
 4. Delete your running/pending job  
 `$ scancel [jobid]`  
@@ -19,6 +21,5 @@
 5. Show accounting info of finished job  
 `$ sacct -j [jobid]`
 
-6. partition information
-`sinfo`
+
 
