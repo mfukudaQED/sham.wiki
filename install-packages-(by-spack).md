@@ -15,7 +15,7 @@ source ${HOME}/spack/share/spack/setup-env.sh
   - fd-find: `$ spack install fd`
   - the silver-searcher(ag): `$ spack install the-silver-searcher`
 
-- load installed packages
+- load installed packages (write in ~/.bashrc)
 ```
 spack load fish fd the-silver-searcher
 ```
