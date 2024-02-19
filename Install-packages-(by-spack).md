@@ -14,7 +14,7 @@ source ${HOME}/spack/share/spack/setup-env.sh
   - fish: `$ spack install fish`
   - fd-find: `$ spack install fd`
   - the silver-searcher(ag): `$ spack install the-silver-searcher`
-  - python (> ver.3.7) : `$ spack install python`
+  - python (> ver.3.9) : `$ spack install python`
 
 - load installed packages (write in ~/.bashrc)
 ```
