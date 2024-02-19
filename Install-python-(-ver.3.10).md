@@ -7,7 +7,7 @@
 
 - Install pip
   - `python3 -m ensurepip --default-pip`
-  - pip install --upgrade pip
+  - `pip install --upgrade pip`
 
 - Install python modules
-  - python3 -m pip install --user --upgrade [module_name]
+  - `python3 -m pip install --user --upgrade [module_name]`
