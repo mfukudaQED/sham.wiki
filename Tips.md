@@ -1,2 +1,2 @@
 - [[For fish shell users]]
-- [[Install python(>ver.3.10)]]
+- [[Install python (>ver.3.10)]]
