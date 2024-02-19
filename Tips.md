@@ -1,3 +1,3 @@
 - [[Install packages (by spack)]]
 - [[For fish shell users]]
-- [[Install python (>ver.3.10)]]
+- [[Install python later version than ver.3.10)]]
