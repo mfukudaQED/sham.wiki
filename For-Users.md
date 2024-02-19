@@ -6,4 +6,4 @@
 
 - [[Sample job script]]
 
-- [[install packages (by spack)]]
+- [[Install packages (by spack)]]
