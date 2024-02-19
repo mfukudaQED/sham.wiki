@@ -16,3 +16,9 @@ curl -sL https://git.io/fisher | source && fisher install jorgebucaran/fisher
   - bass: `$ fisher install edc/bass`
   - peco: `$ fisher install oh-my-fish/plugin-peco`
   - fzf: `$ jethrokuan/fzf`
+
+- spack setting in fish shell
+```
+source /home/fukuda/program/spack/share/spack/setup-env.fish
+spack load fish fd the-silver-searcher python     
+```
