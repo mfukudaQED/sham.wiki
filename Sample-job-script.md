@@ -1,7 +1,7 @@
 ## Partition name
-There are two partitions ("sham" and "sham_all" ) to submit jobs in sham.
-Please use "sham" for ordinary cases.
-"sham" can submit jobs only to the calculation nodes,
+There are two partitions ("sham" and "sham_all" ) to submit jobs in sham.  
+Please use "sham" for ordinary cases.  
+"sham" can submit jobs only to the calculation nodes,  
 while "sham_all" can submit jobs to the sham's login node and calculation nodes.
 
 ## Sample job scripts
