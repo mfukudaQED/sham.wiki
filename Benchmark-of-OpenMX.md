@@ -1,3 +1,6 @@
+# Makefile
+- Makefile of OpenMX is in /home/public/openmx/sample
+
 # runtest result of OpenMX
 ```
 # 1node, 32 MPI, 4 threads
