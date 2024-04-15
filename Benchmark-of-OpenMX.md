@@ -1,5 +1,5 @@
-# Makefile
-- Makefile of OpenMX is in /home/public/openmx/sample
+# Makefile and a sample job script
+- Makefile and a sample job script of OpenMX are in /home/public/openmx/sample
 
 # runtest result of OpenMX
 ```
