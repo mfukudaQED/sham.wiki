@@ -21,3 +21,9 @@ source ${HOME}/spack/share/spack/setup-env.sh
 spack load fish fd the-silver-searcher python
 ```
 
+## Install python module in python installed by Spack
+```
+spack load python
+python3 -m ensurepip --upgrade
+python3 -m pip install numpy
+```
