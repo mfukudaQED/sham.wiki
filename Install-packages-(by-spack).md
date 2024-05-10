@@ -27,3 +27,4 @@ spack load python
 python3 -m ensurepip --upgrade
 python3 -m pip install numpy
 ```
+You should not use "pip install numpy". The pip can be a different python module from Spack's one.
