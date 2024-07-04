@@ -1,5 +1,5 @@
-- To use github on a remote PC cluster, you need to use ssh-agent.
-- It is easier to use "keychain" to simplify the use of ssh-agent, although you use ssh-agent itself on the local PC.
+To use github on a remote PC cluster, you need to use ssh-agent.
+It is easier to use "keychain" to simplify the use of ssh-agent, although you use ssh-agent itself on the local PC.
 [Ref](https://qiita.com/tukiyo3/items/045f86c4242ec53953e2)
 
 ## Case1: use keychain
