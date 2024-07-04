@@ -1,3 +1,4 @@
 - [[Install packages (by spack)]]
 - [[For fish shell users]]
 - [[Install python later version than ver.3.10]]
+- [[How to use GitHub on sham]]
