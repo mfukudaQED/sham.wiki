@@ -1,6 +1,7 @@
 To use github on a remote PC cluster, you need to use ssh-agent.  
 It is easier to use "keychain" to simplify the use of ssh-agent, although you use ssh-agent itself on the local PC.
 [Ref](https://qiita.com/tukiyo3/items/045f86c4242ec53953e2)
+You don't need any setting on remote PC clusters.
 
 ## Case1: use keychain
 ```
@@ -27,4 +28,11 @@ source $HOME/.keychain/$HOSTNAME-sh
 ssh-agent bash
 ssh-add
 ssh-add ~/.ssh/work_id_rsa
+```
+
+## For both Cases
+Example of `~/.ssh/config`
+```
+ Host example.com
+   ForwardAgent yes
 ```
