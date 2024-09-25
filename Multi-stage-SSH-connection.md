@@ -5,9 +5,6 @@ Host clusterA
   HostName clusterA.issp.u-tokyo.ac.jp
   User username
   IdentityFile ~/.ssh/clusterA/id_rsa
-  StrictHostKeyChecking no
-  ForwardX11 yes
-  ForwardAgent yes
 
 Host clusterB
   HostName sham.issp.u-tokyo.ac.jp
