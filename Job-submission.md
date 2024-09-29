@@ -21,5 +21,8 @@
 5. Show accounting info of finished job  
 `$ sacct -j [jobid]`
 
+6. Interactive job execution using 2 nodes
+`$ salloc -N 2 -p sham`
+
 
 
