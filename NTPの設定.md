@@ -33,4 +33,6 @@ pool　192.168.0.100/24 iburst
 $ systemctl restart chronyd.service
 ```
 以下のコマンドで実際に管理ノードと時刻の同期ができているかを確認。
-# chronyc sources
+```
+$ chronyc sources
+```
