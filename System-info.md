@@ -12,6 +12,9 @@
 - job scheduler
   - Slurm (manual [EN](https://slurm.schedmd.com/documentation.html) )
 
+- OS
+  - Rocky Linux 8.7 (Green Obsidian)
+
 # Software info
 - Compiler
   - Intel oneAPI
