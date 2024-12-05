@@ -9,13 +9,13 @@
   - Memory: DDR4-3200, 16GB×16 = 256GB/node
   - SSD: 2TB $\times$ 7
 
-- job scheduler
-  - Slurm (manual [EN](https://slurm.schedmd.com/documentation.html) )
-
+# Software info
 - OS
   - Rocky Linux 8.7 (Green Obsidian)
 
-# Software info
+- job scheduler
+  - Slurm (manual [EN](https://slurm.schedmd.com/documentation.html) )
+
 - Compiler
   - Intel oneAPI
   - AOCC
