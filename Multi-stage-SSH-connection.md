@@ -7,7 +7,7 @@ Host clusterA
   IdentityFile ~/.ssh/clusterA/id_rsa
 
 Host clusterB
-  HostName sham.issp.u-tokyo.ac.jp
+  HostName clusterB.issp.u-tokyo.ac.jp
   User username
   ProxyCommand ssh -q clusterA -W %h:%p
   IdentityFile ~/.ssh/clusterB/id_rsa
