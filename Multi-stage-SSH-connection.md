@@ -1,5 +1,5 @@
 For Multi stage SSH connection (local PC → clusterA → clusterB),   
-write `./ssh/config` as follows.
+write `~/.ssh/config` as follows.
 ```
 Host clusterA
   HostName clusterA.issp.u-tokyo.ac.jp
